@@ -1,6 +1,9 @@
 pipeline {
     agent any
     stages {
+        tools {
+            maven 'Maven 3.6.3'
+        }
         stage('Checkout') {
             steps {
                 checkout scm
