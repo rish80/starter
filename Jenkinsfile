@@ -1,9 +1,10 @@
 pipeline {
     agent any
-    stages {
-        tools {
-            maven 'Maven 3.6.3'
+    tools {
+            maven 'Maven3'
         }
+    stages {
+        
         stage('Checkout') {
             steps {
                 checkout scm
